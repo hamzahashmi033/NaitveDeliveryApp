@@ -45,7 +45,3 @@ dependencies {
         implementation "org.webkit:android-jsc:+"
     }
 }
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
